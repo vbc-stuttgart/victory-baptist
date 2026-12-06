@@ -57,6 +57,51 @@ async function getPodcastEpisodes(): Promise<Episode[]> {
   }
 }
 
+
+// ── YouTube helpers ──────────────────────────────────────────────────────────
+
+const YT_CHANNEL_ID = 'UCeo8fvQnPp5bpEZ7DyO4WUw';
+const YT_FEED_URL = `https://www.youtube.com/feeds/videos.xml?channel_id=${YT_CHANNEL_ID}`;
+
+type YouTubeVideo = { id: string; title: string; date: string };
+
+function decodeEntities(text: string): string {
+  return text
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'");
+}
+
+// Reads the public channel feed. Shorts (links containing /shorts/) are skipped,
+// so only full services and sermons are shown.
+async function getLatestYouTubeVideos(limit = 6): Promise<YouTubeVideo[]> {
+  try {
+    const res = await fetch(YT_FEED_URL, { next: { revalidate: 3600 } });
+    if (!res.ok) return [];
+    const xml = await res.text();
+    const entries = xml.match(/<entry>[\s\S]*?<\/entry>/g) ?? [];
+    const videos: YouTubeVideo[] = [];
+    for (const entry of entries) {
+      const href = between(between(entry, '<link rel="alternate"', '/>'), 'href="', '"');
+      if (!href || href.includes('/shorts/')) continue;
+      const id = between(entry, '<yt:videoId>', '</yt:videoId>');
+      const title = decodeEntities(between(entry, '<title>', '</title>'));
+      const published = between(entry, '<published>', '</published>');
+      if (!id || !title) continue;
+      const date = published
+        ? new Date(published).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
+        : '';
+      videos.push({ id, title, date });
+      if (videos.length >= limit) break;
+    }
+    return videos;
+  } catch {
+    return [];
+  }
+}
+
 // ── Static data ──────────────────────────────────────────────────────────────
 
 const mediaChannels = [
@@ -68,7 +113,11 @@ const mediaChannels = [
 // ── Page ─────────────────────────────────────────────────────────────────────
 
 export default async function SermonsPage() {
-  const episodes = (await getPodcastEpisodes()).slice(0, 10);
+  const [episodes, videos] = await Promise.all([
+    getPodcastEpisodes().then((e) => e.slice(0, 10)),
+    getLatestYouTubeVideos(6),
+  ]);
+  const [latest, ...recent] = videos;
 
   return (
     <>
@@ -84,6 +133,74 @@ export default async function SermonsPage() {
           </AnimatedSection>
         </div>
       </section>
+
+      {/* Latest sermons on YouTube */}
+      {latest && (
+        <SectionWrapper bg="white">
+          <AnimatedSection className="text-center mb-12">
+            <span className="section-label block mb-3">Watch Online</span>
+            <h2>Latest Sermons on YouTube</h2>
+            <p className="font-sans text-church-gray text-base max-w-2xl mx-auto mt-3 leading-relaxed">
+              Our newest Sunday services and Bible lessons from Victory Baptist Church Stuttgart,
+              updated automatically from our YouTube channel.
+            </p>
+          </AnimatedSection>
+
+          <div className="max-w-3xl mx-auto">
+            <div className="relative w-full overflow-hidden rounded-xl shadow-md" style={{ aspectRatio: '16 / 9' }}>
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${latest.id}`}
+                title={latest.title}
+                loading="lazy"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+                className="absolute inset-0 w-full h-full border-0"
+              />
+            </div>
+            <p className="font-sans text-church-gray text-sm mt-3 text-center">
+              <span className="font-semibold text-church-navy">{latest.title}</span>
+              {latest.date ? ` · ${latest.date}` : ''}
+            </p>
+          </div>
+
+          {recent.length > 0 && (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+              {recent.map((v) => (
+                <a
+                  key={v.id}
+                  href={`https://www.youtube.com/watch?v=${v.id}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="card-base overflow-hidden hover:shadow-md transition-shadow duration-200 group"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`}
+                    alt=""
+                    loading="lazy"
+                    className="w-full aspect-video object-cover"
+                  />
+                  <div className="p-5">
+                    <h3 className="text-base mb-1 group-hover:text-church-gold transition-colors">{v.title}</h3>
+                    {v.date && <p className="font-sans text-church-gray text-sm">{v.date}</p>}
+                  </div>
+                </a>
+              ))}
+            </div>
+          )}
+
+          <div className="text-center mt-10">
+            <a
+              href="https://www.youtube.com/@VbcStuttgart/streams"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-sans text-sm text-church-gold hover:text-church-navy transition-colors underline underline-offset-2"
+            >
+              See all sermons on YouTube →
+            </a>
+          </div>
+        </SectionWrapper>
+      )}
 
       {/* Media channels */}
       <SectionWrapper bg="cream">
