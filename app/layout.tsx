@@ -24,7 +24,7 @@ const lora = Lora({
 
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.victorybaptist-stuttgart.de'),
+  metadataBase: new URL('https://www.vbc-stuttgart.com'),
   title: {
     default: 'Victory Baptist Church Stuttgart, English-Speaking Church for the Military Community',
     template: '%s | Victory Baptist Church Stuttgart',
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://www.victorybaptist-stuttgart.de',
+    url: 'https://www.vbc-stuttgart.com',
     siteName: 'Victory Baptist Church Stuttgart',
     title: 'Victory Baptist Church Stuttgart, English-Speaking Church for the Military Community',
     description:
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     images: ['/images/og-image.jpg'],
   },
   alternates: {
-    canonical: 'https://www.victorybaptist-stuttgart.de',
+    canonical: 'https://www.vbc-stuttgart.com',
   },
   robots: {
     index: true,

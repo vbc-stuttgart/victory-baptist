@@ -3,7 +3,7 @@ import SectionWrapper from '@/components/ui/SectionWrapper';
 
 export const metadata: Metadata = {
   title: 'Legal Notice',
-  description: 'Legal notice for Victory Baptist Church Stuttgart pursuant to § 5 TMG.',
+  description: 'Legal notice for Victory Baptist Church Stuttgart pursuant to § 5 DDG.',
   robots: { index: false },
 };
 
@@ -20,37 +20,56 @@ export default function ImpressumPage() {
       <SectionWrapper bg="cream">
         <div className="prose-church max-w-3xl">
 
-          <h2>Information pursuant to § 5 TMG</h2>
-
+          <h2>Angaben gemäß § 5 DDG</h2>
           <p>
-            <strong>Victory Baptist Church e.V.</strong><br />
-            Schulze-Delitzsch-Straße 30<br />
-            70565 Stuttgart<br />
-            Germany
+            <strong>Global Evangelism Ministry Services Germany e.V.</strong><br />
+            (Victory Baptist Church Stuttgart)<br />
+            Nachtigallenweg 20/1<br />
+            75050 Gemmingen<br />
+            Deutschland
           </p>
-
-          <h2>Contact</h2>
           <p>
-            Email:{' '}
+            Vertreten durch den Vorstand: Patrick Levi Ndjaboue Tatmen, Ruth Christelle Ndjaboue
+          </p>
+          <p>
+            Kontakt: Patrick Levi, E-Mail:{' '}
             <a href="mailto:victory.stuttgart@gmail.com">
               victory.stuttgart@gmail.com
             </a>
-            <br />
-            Phone:{' '}
+            , Telefon:{' '}
             <a href="tel:+491773373200">+49 177 3373200</a>
           </p>
-
-          <h2>Person responsible for content pursuant to § 55 (2) RStV</h2>
           <p>
-           Victory Baptist Church e.V. <br />
-            Schulze-Delitzsch-Straße 30<br />
-            70565 Stuttgart
+            Registereintrag: Vereinsregister, Registergericht: Amtsgericht Stuttgart, Registernummer: VR 725690
+          </p>
+          <p>
+            Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: Patrick Levi Ndjaboue Tatmen, Nachtigallenweg 20/1, 75050 Gemmingen
           </p>
 
-          <h2>Legal status</h2>
+          <h2>Information pursuant to § 5 DDG</h2>
           <p>
-            Victory Baptist Church e.V. is an independent Baptist church. It is not a
-            corporation under public law.
+            <strong>Global Evangelism Ministry Services Germany e.V.</strong><br />
+            (Victory Baptist Church Stuttgart)<br />
+            Nachtigallenweg 20/1<br />
+            75050 Gemmingen<br />
+            Germany
+          </p>
+          <p>
+            Represented by the Executive Board: Patrick Levi Ndjaboue Tatmen, Ruth Christelle Ndjaboue
+          </p>
+          <p>
+            Contact: Patrick Levi, Email:{' '}
+            <a href="mailto:victory.stuttgart@gmail.com">
+              victory.stuttgart@gmail.com
+            </a>
+            , Phone:{' '}
+            <a href="tel:+491773373200">+49 177 3373200</a>
+          </p>
+          <p>
+            Register entry: Register of Associations (Vereinsregister), Registration court: Amtsgericht Stuttgart, Register number: VR 725690
+          </p>
+          <p>
+            Responsible for the content pursuant to § 18 (2) MStV: Patrick Levi Ndjaboue Tatmen, Nachtigallenweg 20/1, 75050 Gemmingen
           </p>
 
           <h2>Liability for content</h2>

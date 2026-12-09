@@ -25,13 +25,18 @@ export default function DatenschutzPage() {
             The party responsible for data processing on this website is:
           </p>
           <p>
-            <strong>Victory Baptist Church Stuttgart</strong><br />
-            Schulze-Delitzsch-Straße 30<br />
-            70565 Stuttgart<br />
+            <strong>Global Evangelism Ministry Services Germany e.V.</strong><br />
+            (Victory Baptist Church Stuttgart)<br />
+            Nachtigallenweg 20/1<br />
+            75050 Gemmingen<br />
+            Deutschland<br />
             Email:{' '}
             <a href="mailto:victory.stuttgart@gmail.com">
               victory.stuttgart@gmail.com
             </a>
+            <br />
+            Phone:{' '}
+            <a href="tel:+491773373200">+49 177 3373200</a>
           </p>
 
           <h2>2. Collection and Storage of Personal Data</h2>
