@@ -77,7 +77,7 @@ export default function ImpressumPage() {
             The content of this website has been compiled with the greatest possible care.
             However, we cannot guarantee the accuracy, completeness, or up-to-date nature of
             the content. As a service provider, we are responsible for our own content on these
-            pages in accordance with § 7 (1) TMG and general law.
+            pages in accordance with § 7 (1) DDG and general law.
           </p>
 
           <h2>Liability for links</h2>
