@@ -4,6 +4,8 @@ import SectionWrapper from '@/components/ui/SectionWrapper';
 import AnimatedSection, { AnimatedItem } from '@/components/ui/AnimatedSection';
 import BibleVerseSection from '@/components/sections/BibleVerseSection';
 import Button from '@/components/ui/Button';
+import WhatsAppButton from '@/components/ui/WhatsAppButton';
+import { MAPS_DIRECTIONS, WHATSAPP_GENERAL } from '@/lib/siteLinks';
 import { RiMapPin2Line, RiArrowRightLine, RiCarLine, RiBusLine, RiInformationLine, RiMailLine } from 'react-icons/ri';
 
 export const metadata: Metadata = {
@@ -232,9 +234,17 @@ export default function ServicesPage() {
                 <p className="font-sans text-church-gray">Nearest stop: <strong className="text-church-navy">Lapp Kabel</strong> (U-Bahn) / <strong className="text-church-navy">Vaihingen</strong> (S-Bahn)</p>
               </div>
             </div>
-            <Button as="link" href="/contact" variant="primary" size="md">
-              Get in Touch <RiArrowRightLine className="ml-1" aria-hidden="true" />
-            </Button>
+            <div className="flex flex-wrap gap-3">
+              <a
+                href={MAPS_DIRECTIONS}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full font-sans font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 min-h-[48px] bg-church-navy text-white hover:bg-church-navyLight focus-visible:ring-church-gold px-8 py-4 text-base"
+              >
+                Get Directions <RiArrowRightLine className="ml-1" aria-hidden="true" />
+              </a>
+              <WhatsAppButton href={WHATSAPP_GENERAL} />
+            </div>
           </AnimatedSection>
           <AnimatedSection delay={0.2}>
             <div className="rounded-2xl overflow-hidden h-80 border border-gray-100 shadow-sm">

@@ -3,8 +3,10 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { RiMenuLine, RiCloseLine, RiWhatsappLine } from 'react-icons/ri';
+import { RiMenuLine, RiCloseLine } from 'react-icons/ri';
 import Button from '@/components/ui/Button';
+import WhatsAppButton from '@/components/ui/WhatsAppButton';
+import { WHATSAPP_GENERAL } from '@/lib/siteLinks';
 
 const navLinks = [
   { label: 'Home',         href: '/' },
@@ -73,16 +75,7 @@ export default function Navbar() {
 
         {/* CTA buttons */}
         <div className="hidden md:flex items-center gap-3">
-          <a
-            href="https://wa.me/491773373200"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-church-navy text-white font-sans font-medium text-sm rounded-full px-4 py-2 hover:bg-church-navyLight transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-church-gold"
-            aria-label="Chat with us on WhatsApp"
-          >
-            <RiWhatsappLine size={16} aria-hidden="true" />
-            Chat with us
-          </a>
+          <WhatsAppButton href={WHATSAPP_GENERAL} label="Chat with us" size="sm" aria-label="Chat with us on WhatsApp" />
           <Button as="link" href="/contact" variant="primary" size="sm">
             Contact
           </Button>
@@ -124,7 +117,8 @@ export default function Navbar() {
               );
             })}
           </ul>
-          <div className="mt-8">
+          <div className="mt-8 flex flex-col gap-4">
+            <WhatsAppButton href={WHATSAPP_GENERAL} label="Chat with us on WhatsApp" className="w-full" />
             <Button as="link" href="/services" variant="gold" fullWidth size="lg">
               Join Us Sunday
             </Button>

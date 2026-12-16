@@ -4,6 +4,13 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { RiArrowRightLine, RiGlobalLine, RiExternalLinkLine } from 'react-icons/ri';
 
+const serviceTimes = [
+  { name: 'Sunday Morning Service', when: 'Sunday, 10:30 AM' },
+  { name: 'German Service', when: 'Sunday, 10:00 AM' },
+  { name: 'Advanced Christianity', when: 'Sunday, 6:00 PM (Jan–May, Sep–Dec) / 1:00 PM (Jun–Aug)' },
+  { name: 'The Hour of Power', when: 'Wednesday, 7:00 PM' },
+];
+
 const posters = [
   { src: '/images/vbc_poster_1b.jpg', alt: 'Sunday Morning Service, Sunday 10:30 AM. With the truth in his hands and the love of Christ in his heart.' },
   { src: '/images/vbc_poster_2b.jpg', alt: 'Advanced Christianity, Sunday 6:00 PM, June to August 1:00 PM. We deepen our roots, so that we rise higher.' },
@@ -20,6 +27,18 @@ export default function ServicesSection() {
         <p className="font-sans text-church-gray mt-4 max-w-xl mx-auto text-base md:text-lg">
           All services are in English. No registration needed — just come as you are.
         </p>
+      </AnimatedSection>
+
+      {/* Plain-text service times */}
+      <AnimatedSection className="max-w-3xl mx-auto mb-12">
+        <dl className="card-base divide-y divide-gray-100 px-5 md:px-8">
+          {serviceTimes.map((s) => (
+            <div key={s.name} className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 sm:gap-6 py-4">
+              <dt className="font-serif font-semibold text-church-navy text-lg">{s.name}</dt>
+              <dd className="font-sans text-church-gray text-base sm:text-right">{s.when}</dd>
+            </div>
+          ))}
+        </dl>
       </AnimatedSection>
 
       {/* Service cards */}

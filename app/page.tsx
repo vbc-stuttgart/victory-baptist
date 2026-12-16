@@ -1,4 +1,6 @@
 import HeroSection       from '@/components/sections/HeroSection';
+import QuickInfoStrip    from '@/components/sections/QuickInfoStrip';
+import LocationSection   from '@/components/sections/LocationSection';
 import AboutSection      from '@/components/sections/AboutSection';
 import ServicesSection   from '@/components/sections/ServicesSection';
 import EventsSection     from '@/components/sections/EventsSection';
@@ -11,8 +13,10 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
-      <AboutSection />
+      <QuickInfoStrip />
       <ServicesSection />
+      <LocationSection />
+      <AboutSection />
       <EventsSection />
       <BibleVerseSection />
       <TeamSection />

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { WHATSAPP_RIDE } from '@/lib/siteLinks';
 import { RiFacebookFill, RiInstagramLine, RiYoutubeFill, RiMapPin2Line, RiTimeLine, RiMailLine, RiWhatsappLine } from 'react-icons/ri';
 
 const quickLinks = [
@@ -18,7 +19,7 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-church-navy text-white" role="contentinfo">
+    <footer className="bg-church-navy text-white pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:pb-0" role="contentinfo">
       <div className="max-w-6xl mx-auto px-6 py-16 md:py-20">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
 
@@ -96,7 +97,7 @@ export default function Footer() {
               <p className="font-sans text-white/60 text-sm">
                 Need a ride?{' '}
                 <a
-                  href="https://wa.me/491773373200"
+                  href={WHATSAPP_RIDE}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-church-gold hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-church-gold rounded"

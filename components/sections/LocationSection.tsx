@@ -1,7 +1,7 @@
 import SectionWrapper from '@/components/ui/SectionWrapper';
 import AnimatedSection from '@/components/ui/AnimatedSection';
-import Button from '@/components/ui/Button';
-import { RiMapPin2Line, RiCarLine, RiBusLine } from 'react-icons/ri';
+import { RiMapPin2Line, RiCarLine, RiBusLine, RiDirectionLine } from 'react-icons/ri';
+import { MAPS_DIRECTIONS } from '@/lib/siteLinks';
 
 export default function LocationSection() {
   return (
@@ -43,14 +43,21 @@ export default function LocationSection() {
               <div className="flex items-start gap-2">
                 <RiBusLine size={18} className="text-church-gold shrink-0 mt-0.5" aria-hidden="true" />
                 <p className="font-sans text-church-gray text-sm">
-                  Nearest S-Bahn / U-Bahn stop:<br />
-                  <strong className="text-church-navy">Lapp Kabel</strong>
+                  Nearest stops:<br />
+                  S-Bahn <strong className="text-church-navy">Vaihingen</strong><br />
+                  U-Bahn <strong className="text-church-navy">Lapp Kabel</strong>
                 </p>
               </div>
 
-              <Button as="link" href="/contact" variant="outline" size="sm">
+              <a
+                href={MAPS_DIRECTIONS}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full font-sans font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 min-h-[48px] bg-church-navy text-white hover:bg-church-navyLight focus-visible:ring-church-gold px-8 py-4 text-base"
+              >
+                <RiDirectionLine size={20} aria-hidden="true" />
                 Get Directions
-              </Button>
+              </a>
             </div>
 
             {/* Right: map placeholder */}

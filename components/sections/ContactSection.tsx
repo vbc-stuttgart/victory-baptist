@@ -2,7 +2,9 @@
 
 import SectionWrapper from '@/components/ui/SectionWrapper';
 import AnimatedSection from '@/components/ui/AnimatedSection';
-import { RiMapPin2Line, RiTimeLine, RiMailLine, RiFacebookFill, RiInstagramLine, RiYoutubeFill, RiCarLine, RiBusLine } from 'react-icons/ri';
+import { RiMapPin2Line, RiTimeLine, RiMailLine, RiFacebookFill, RiInstagramLine, RiYoutubeFill, RiCarLine, RiBusLine, RiWhatsappLine, RiPhoneLine } from 'react-icons/ri';
+import WhatsAppButton from '@/components/ui/WhatsAppButton';
+import { WHATSAPP_GENERAL, WHATSAPP_RIDE, PHONE_TEL, PHONE_DISPLAY } from '@/lib/siteLinks';
 import Button from '@/components/ui/Button';
 import { useState, FormEvent } from 'react';
 
@@ -59,7 +61,7 @@ export default function ContactSection() {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
 
         {/* Left: Form */}
-        <AnimatedSection>
+        <AnimatedSection className="order-2 lg:order-1">
           {submitted ? (
             <div className="card-base p-10 text-center">
               <div className="text-5xl mb-4">✉️</div>
@@ -141,7 +143,7 @@ export default function ContactSection() {
         </AnimatedSection>
 
         {/* Right: Info card */}
-        <AnimatedSection delay={0.2}>
+        <AnimatedSection delay={0.2} className="order-1 lg:order-2">
           <div className="bg-church-navy text-white rounded-2xl p-8 md:p-10 h-full flex flex-col">
             <h3 className="font-serif font-semibold text-xl text-white mb-8">Find Us</h3>
 
@@ -198,7 +200,7 @@ export default function ContactSection() {
     <span className="font-sans text-xs uppercase tracking-widest text-church-gold block mb-1">Ride / Pickup</span>
     <p className="font-sans text-white/85 text-sm">
       Do you need a ride? Please{' '}
-      <a href="/contact" className="text-church-gold underline underline-offset-2 hover:text-white transition-colors">
+      <a href={WHATSAPP_RIDE} target="_blank" rel="noopener noreferrer" className="text-church-gold underline underline-offset-2 hover:text-white transition-colors">
         contact us
       </a>
       {' '}— we&apos;ll be happy to help.
@@ -219,6 +221,30 @@ export default function ContactSection() {
                     className="font-sans text-white/85 text-sm hover:text-church-gold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-church-gold rounded"
                   >
                     victory.stuttgart@gmail.com
+                  </a>
+                </div>
+              </li>
+              <li className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                  <RiWhatsappLine size={18} className="text-church-gold" aria-hidden="true" />
+                </div>
+                <div>
+                  <span className="font-sans text-xs uppercase tracking-widest text-church-gold block mb-2">WhatsApp</span>
+                  <WhatsAppButton href={WHATSAPP_GENERAL} size="sm" />
+                </div>
+              </li>
+
+              <li className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                  <RiPhoneLine size={18} className="text-church-gold" aria-hidden="true" />
+                </div>
+                <div>
+                  <span className="font-sans text-xs uppercase tracking-widest text-church-gold block mb-1">Phone</span>
+                  <a
+                    href={PHONE_TEL}
+                    className="inline-flex items-center min-h-[44px] font-sans text-white/85 text-sm hover:text-church-gold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-church-gold rounded"
+                  >
+                    {PHONE_DISPLAY}
                   </a>
                 </div>
               </li>
