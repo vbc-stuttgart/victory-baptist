@@ -6,7 +6,7 @@ import { RiArrowRightLine, RiGlobalLine, RiExternalLinkLine } from 'react-icons/
 
 const serviceTimes = [
   { name: 'Sunday Morning Service', when: 'Sunday, 10:30 AM' },
-  { name: 'German Service', when: 'Sunday, 10:00 AM' },
+  { name: 'Deutscher Gottesdienst', when: 'Sunday, 10:00 AM' },
   { name: 'Advanced Christianity', when: 'Sunday, 6:00 PM (Jan–May, Sep–Dec) / 1:00 PM (Jun–Aug)' },
   { name: 'The Hour of Power', when: 'Wednesday, 7:00 PM' },
 ];
@@ -89,7 +89,7 @@ export default function ServicesSection() {
             </p>
           </div>
           <a
-            href="http://www.wgg-baptisten.de/"
+            href="https://www.wgg-baptisten.de"
             target="_blank"
             rel="noopener noreferrer"
             className="shrink-0 inline-flex items-center gap-1.5 font-sans text-sm font-medium text-church-navy hover:text-church-navyLight transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-church-navy rounded whitespace-nowrap"

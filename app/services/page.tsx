@@ -6,7 +6,7 @@ import BibleVerseSection from '@/components/sections/BibleVerseSection';
 import Button from '@/components/ui/Button';
 import WhatsAppButton from '@/components/ui/WhatsAppButton';
 import { MAPS_DIRECTIONS, WHATSAPP_GENERAL } from '@/lib/siteLinks';
-import { RiMapPin2Line, RiArrowRightLine, RiCarLine, RiBusLine, RiInformationLine, RiMailLine } from 'react-icons/ri';
+import { RiMapPin2Line, RiArrowRightLine, RiCarLine, RiBusLine, RiInformationLine, RiMailLine, RiExternalLinkLine } from 'react-icons/ri';
 
 export const metadata: Metadata = {
   title: 'Services',
@@ -77,7 +77,7 @@ export default function ServicesPage() {
                   { label: 'Sunday Morning Service',  note: 'Sun · 10:30 AM',            desc: 'Our main worship service featuring congregational singing, prayer, and pastoral preaching from the King James Bible.' },
                   { label: 'Advanced Christianity', note: null, desc: 'A deeper and practical study of God\'s Word; teaching every man in all wisdom so that we may present every man perfect in Christ Jesus.', schedule: [{ period: 'Jan – May', time: 'Sun · 6:00 PM' }, { period: 'June – Aug', time: 'Sun · 1:00 PM' }, { period: 'Sept – Dec', time: 'Sun · 6:00 PM' }] },
                   { label: 'The Hour of Power',note: 'Wed · 7:00 PM',             desc: 'The prayer meeting is the powerhouse of the church. We gather mid-week for corporate prayer, Bible reading, and fellowship.' },
-                  { label: 'German Service',           note: 'Sun · 10:00 AM',             desc: 'A German-language service for our German-speaking friends.' },
+                  { label: 'Deutscher Gottesdienst',           note: 'Sun · 10:00 AM',             desc: 'A German-language service for our German-speaking friends.', href: 'https://www.wgg-baptisten.de' },
                 ].map((item) => (
                   <li key={item.label} className="flex items-start gap-3 px-6 py-3.5">
                     <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-church-gold shrink-0" aria-hidden="true" />
@@ -97,6 +97,17 @@ export default function ServicesPage() {
                         </div>
                       )}
                       <p className="font-sans text-xs text-church-gray mt-1 leading-relaxed">{item.desc}</p>
+                      {'href' in item && item.href && (
+                        <a
+                          href={item.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 font-sans text-xs font-medium text-church-navy underline underline-offset-2 hover:text-church-gold transition-colors mt-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-church-gold rounded"
+                        >
+                          www.wgg-baptisten.de
+                          <RiExternalLinkLine size={12} aria-hidden="true" />
+                        </a>
+                      )}
                     </div>
                   </li>
                 ))}
