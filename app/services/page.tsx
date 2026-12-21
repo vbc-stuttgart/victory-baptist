@@ -65,12 +65,12 @@ export default function ServicesPage() {
 
         <AnimatedSection stagger className="grid grid-cols-1 md:grid-cols-3 gap-6">
 
-          {/* Column 1 — Worship & Grow */}
+          {/* Column 1 — Learn and Grow */}
           <AnimatedItem>
             <div className="card-base h-full flex flex-col overflow-hidden">
               <div className="bg-church-navy px-6 py-4">
                 <span className="font-sans text-xs uppercase tracking-widest text-church-gold block mb-1">Grow in Faith</span>
-                <h3 className="font-serif text-white text-xl">Worship & Grow</h3>
+                <h3 className="font-serif text-white text-xl">Learn and Grow</h3>
               </div>
               <ul className="flex-1 divide-y divide-gray-100">
                 {[
