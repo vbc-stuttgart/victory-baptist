@@ -44,7 +44,7 @@ export default function ServicesPage() {
             <span className="section-label block mb-4 text-church-gold">Times & Location</span>
             <h1 className="text-white text-5xl md:text-6xl mb-6">Services</h1>
             <p className="font-lora italic text-white/80 text-xl max-w-2xl mx-auto">
-              Join us for worship, Bible preaching, and fellowship. All services in English.
+              Join us for Bible preaching and fellowship. All services in English.
             </p>
             <p className="font-sans text-white/60 text-base mt-4 font-medium">
               Sunday Morning Service · 10:30 AM · Schulze-Delitzsch-Straße 30, 70565 Stuttgart
@@ -57,7 +57,7 @@ export default function ServicesPage() {
       <SectionWrapper bg="cream">
         <AnimatedSection className="text-center mb-14">
           <span className="section-label block mb-3">Everything We Offer</span>
-          <h2 className="text-balance">Worship, Community & Events</h2>
+          <h2 className="text-balance">Events</h2>
           <p className="font-sans text-church-gray mt-4 max-w-xl mx-auto">
             All are welcome — whatever your age or background. Find your place at Victory Baptist Church.
           </p>
