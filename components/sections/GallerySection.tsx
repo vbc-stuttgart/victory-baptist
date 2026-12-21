@@ -14,7 +14,6 @@ const mediaItems: MediaItem[] = [
   { type: 'image', src: '/images/Sunday Morning Service.jpg',   alt: 'Sunday Morning Service'   },
   { type: 'image', src: '/images/pastor_jobway.png',   alt: 'Pastor'   },
   { type: 'image', src: '/images/House_of_God_2.jpg',           alt: 'House of God'             },  
-  { type: 'video', src: '/images/Prayer1.m4v',                  alt: 'Prayer Meeting'           },
   { type: 'image', src: '/images/Sunday_School.jpg',            alt: 'Sunday School'            },
   { type: 'image', src: '/images/Sunday School — Children.jpg', alt: 'Sunday School'            },
   { type: 'image', src: '/images/Christmas1.png',               alt: 'Christmas Service'        },
