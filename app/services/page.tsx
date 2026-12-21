@@ -44,7 +44,7 @@ export default function ServicesPage() {
             <span className="section-label block mb-4 text-church-gold">Times & Location</span>
             <h1 className="text-white text-5xl md:text-6xl mb-6">Services</h1>
             <p className="font-lora italic text-white/80 text-xl max-w-2xl mx-auto">
-              Join us for Bible preaching and fellowship. All services in English.
+              Join us for Bible preaching and fellowship.
             </p>
             <p className="font-sans text-white/60 text-base mt-4 font-medium">
               Sunday Morning Service · 10:30 AM · Schulze-Delitzsch-Straße 30, 70565 Stuttgart
