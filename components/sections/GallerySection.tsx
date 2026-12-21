@@ -31,19 +31,6 @@ const mediaItems: MediaItem[] = [
   { type: 'image', src: '/images/JBC1.png',                     alt: 'Church Service'           },
   { type: 'image', src: '/images/Thanks_Giving_4.jpg',          alt: 'Thanksgiving Celebration' },
   { type: 'image', src: '/images/Thanks_Giving_5.jpg',          alt: 'Thanksgiving Celebration' },
-  { type: 'image', src: '/images/Thanks_Giving_6.jpg',          alt: 'Thanksgiving Celebration' },
-  { type: 'video', src: '/images/Prayer2.m4v',                  alt: 'Prayer'                   },
-  { type: 'image', src: '/images/Thanks_Giving_7.jpg',          alt: 'Thanksgiving Celebration' },
-  { type: 'image', src: '/images/Thanks_Giving_8.jpg',          alt: 'Thanksgiving Celebration' },
-  { type: 'image', src: '/images/Thanks_Giving_9.jpg',          alt: 'Thanksgiving Celebration' },
-  { type: 'image', src: '/images/Thanks_Giving_10.jpg',         alt: 'Thanksgiving Celebration' },
-  { type: 'image', src: '/images/Child_Care.jpg',               alt: 'Childcare'                },
-  { type: 'image', src: '/images/Craftings.jpg',                alt: 'Church Activities'        },
-  { type: 'image', src: '/images/House_Of_God.jpg',             alt: 'House of God'             },
-  { type: 'image', src: '/images/Christmas2.png',               alt: 'Christmas Service'        },
-  { type: 'image', src: '/images/Junior_School1.png',           alt: 'Junior Church'            },
-  { type: 'image', src: '/images/VBC.jpg',                      alt: 'Victory Baptist Church'   },
-  { type: 'video', src: '/images/Prayer3.m4v',                  alt: 'Prayer'                   },
 
 ];
 
