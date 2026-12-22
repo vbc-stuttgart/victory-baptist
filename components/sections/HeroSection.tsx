@@ -21,7 +21,7 @@ const blurDataURL =
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-[78vh] flex items-center justify-center overflow-hidden bg-church-navy" aria-label="Hero">
+    <section className="relative min-h-[78vh] pt-28 pb-12 md:pt-0 md:pb-0 flex items-center justify-center overflow-hidden bg-church-navy" aria-label="Hero">
       {/* Background image */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -62,7 +62,7 @@ export default function HeroSection() {
 
         <motion.blockquote
           {...fadeUp(0.55)}
-          className="font-lora italic text-white/65 text-sm mt-4"
+          className="font-lora italic text-white/90 text-sm mt-4"
           cite="1 Peter 3:18"
         >
           &ldquo;For Christ also hath once suffered for sins, the just for the unjust, that he might bring us to God.&rdquo; — 1 Peter 3:18

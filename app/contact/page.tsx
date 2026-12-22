@@ -15,7 +15,6 @@ export default function ContactPage() {
       <section className="bg-church-navy section-padding pt-40">
         <div className="container-base text-center">
           <AnimatedSection>
-            <span className="section-label block mb-4 text-church-gold">We&apos;d Love to Hear from You</span>
             <h1 className="text-white text-5xl md:text-6xl mb-6">Contact Us</h1>
             <p className="font-lora italic text-white/80 text-xl max-w-2xl mx-auto">
               Questions, prayer requests, or just a hello — we are here for you.

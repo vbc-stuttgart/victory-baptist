@@ -75,7 +75,14 @@ export default function Footer() {
             <ul className="space-y-3 text-white/80 text-sm" role="list">
               <li className="flex items-start gap-3">
                 <RiMapPin2Line className="shrink-0 mt-0.5 text-church-gold" size={16} aria-hidden="true" />
-                <span>Schulze-Delitzsch-Straße 30<br />70565 Stuttgart (Vaihingen)</span>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Schulze-Delitzsch-Stra%C3%9Fe+30%2C+70565+Stuttgart"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-church-gold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-church-gold rounded"
+                >
+                  Schulze-Delitzsch-Straße 30<br />70565 Stuttgart (Vaihingen)
+                </a>
               </li>
               <li className="flex items-start gap-3">
                 <RiTimeLine className="shrink-0 mt-0.5 text-church-gold" size={16} aria-hidden="true" />

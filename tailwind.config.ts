@@ -17,6 +17,7 @@ const config: Config = {
           olive:     '#6E7F5B',
           navyLight: '#2E5480',
           goldLight: '#D9BC85',
+          goldDark:  '#8A6A2E',
         },
       },
       fontFamily: {

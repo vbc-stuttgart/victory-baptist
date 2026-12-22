@@ -71,7 +71,7 @@ export default function EventsSection() {
 
                 {/* Ghost title */}
                 <div className="absolute bottom-0 left-0 right-0 px-5 pb-4">
-                  <h3 className="font-serif text-white/60 text-2xl leading-tight">{event.title}</h3>
+                  <h3 className="font-serif text-white text-2xl leading-tight">{event.title}</h3>
                 </div>
               </div>
 

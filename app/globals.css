@@ -59,7 +59,7 @@ html {
   }
 
   .section-label {
-    @apply font-sans text-sm uppercase tracking-widest text-church-gold;
+    @apply font-sans text-sm uppercase tracking-widest text-church-goldDark;
   }
 
   .focus-ring {

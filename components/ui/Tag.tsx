@@ -7,7 +7,7 @@ interface TagProps {
 }
 
 const colorMap = {
-  gold:  'bg-church-gold/10 text-church-gold',
+  gold:  'bg-church-gold/10 text-church-goldDark',
   olive: 'bg-church-olive/10 text-church-olive',
   navy:  'bg-church-navy/10 text-church-navy',
 };
