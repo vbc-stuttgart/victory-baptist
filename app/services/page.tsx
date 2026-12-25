@@ -282,7 +282,7 @@ export default function ServicesPage() {
           <span className="section-label block mb-3">Life at Victory Baptist</span>
           <h2 className="text-balance">Our Church in Pictures</h2>
           <p className="font-sans text-church-gray mt-4 max-w-xl mx-auto">
-            A glimpse into our Sunday services, events, and community life.
+            A glimpse into our church family life.
           </p>
         </AnimatedSection>
 
