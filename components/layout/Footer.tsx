@@ -30,8 +30,7 @@ export default function Footer() {
               <span className="font-sans text-xs text-church-gold tracking-widest uppercase mt-1 block">Stuttgart, Germany</span>
             </Link>
             <p className="font-sans text-sm text-white/60 mt-4 leading-relaxed">
-              An English-speaking, independent Baptist church.<br />
-              Everyone is welcome.
+              An English-speaking, independent Baptist church.
             </p>
             <p className="font-lora italic text-church-gold/80 text-sm mt-5 tracking-wide">
               Bible-believing · International · Welcoming
