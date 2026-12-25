@@ -28,7 +28,6 @@ const faqs = [
   { q: 'Do I need to register for Sunday services?', a: 'No — regular Sunday services are open to everyone with no registration required. Just come!' },
   { q: 'Is there childcare available?', a: 'Yes. We provide a nursery for children ages 0–3 and Junior Church for ages 4–12 during the Sunday morning service.' },
   { q: 'Are services in English?', a: 'Yes. All services are conducted in English. We also hold a German-language service at 10:00 AM on Sundays.' },
-  { q: 'Is there a dress code?', a: 'No dress code — come as you are. What matters is that you feel welcome and at home.' },
   { q: 'How long is the Sunday morning service?', a: 'Approximately 75–90 minutes, including worship and preaching.' },
   { q: 'Is there parking?', a: 'Yes — free parking is available onsite. The nearest S-Bahn stop is Vaihingen and the nearest U-Bahn stop is Lapp Kabel.' },
   { q: 'Do you need a pick-up / ride service?', a: 'Yes — if you need a ride to church, please contact us in advance and we will do our best to arrange it for you.' },
