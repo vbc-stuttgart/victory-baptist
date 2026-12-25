@@ -33,7 +33,7 @@ export default function Footer() {
               An English-speaking, independent Baptist church.
             </p>
             <p className="font-lora italic text-church-gold/80 text-sm mt-5 tracking-wide">
-              Bible-believing · International · Welcoming
+              Bible-believing · International · Loving Jesus-Christ
             </p>
           </div>
 
