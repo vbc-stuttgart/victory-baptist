@@ -24,8 +24,9 @@ export default function ImpressumPage() {
           <p>
             <strong>Global Evangelism Ministry Services Germany e.V.</strong><br />
             (Victory Baptist Church Stuttgart)<br />
-            Nachtigallenweg 20/1<br />
-            75050 Gemmingen<br />
+            c/o Victory Baptist Church<br />
+            Schulze-Delitzsch-Straße 30<br />
+            70565 Stuttgart<br />
             Deutschland
           </p>
           <p>
@@ -43,15 +44,16 @@ export default function ImpressumPage() {
             Registereintrag: Vereinsregister, Registergericht: Amtsgericht Stuttgart, Registernummer: VR 725690
           </p>
           <p>
-            Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: Patrick Levi Ndjaboue Tatmen, Nachtigallenweg 20/1, 75050 Gemmingen
+            Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: Patrick Levi Ndjaboue Tatmen, c/o Victory Baptist Church, Schulze-Delitzsch-Straße 30, 70565 Stuttgart
           </p>
 
           <h2>Information pursuant to § 5 DDG</h2>
           <p>
             <strong>Global Evangelism Ministry Services Germany e.V.</strong><br />
             (Victory Baptist Church Stuttgart)<br />
-            Nachtigallenweg 20/1<br />
-            75050 Gemmingen<br />
+            c/o Victory Baptist Church<br />
+            Schulze-Delitzsch-Straße 30<br />
+            70565 Stuttgart<br />
             Germany
           </p>
           <p>
@@ -69,7 +71,7 @@ export default function ImpressumPage() {
             Register entry: Register of Associations (Vereinsregister), Registration court: Amtsgericht Stuttgart, Register number: VR 725690
           </p>
           <p>
-            Responsible for the content pursuant to § 18 (2) MStV: Patrick Levi Ndjaboue Tatmen, Nachtigallenweg 20/1, 75050 Gemmingen
+            Responsible for the content pursuant to § 18 (2) MStV: Patrick Levi Ndjaboue Tatmen, c/o Victory Baptist Church, Schulze-Delitzsch-Straße 30, 70565 Stuttgart
           </p>
 
           <h2>Liability for content</h2>

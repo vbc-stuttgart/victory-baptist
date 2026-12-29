@@ -27,8 +27,9 @@ export default function DatenschutzPage() {
           <p>
             <strong>Global Evangelism Ministry Services Germany e.V.</strong><br />
             (Victory Baptist Church Stuttgart)<br />
-            Nachtigallenweg 20/1<br />
-            75050 Gemmingen<br />
+            c/o Victory Baptist Church<br />
+            Schulze-Delitzsch-Straße 30<br />
+            70565 Stuttgart<br />
             Deutschland<br />
             Email:{' '}
             <a href="mailto:victory.stuttgart@gmail.com">
