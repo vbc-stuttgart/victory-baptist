@@ -11,7 +11,7 @@ const prayerSteps = [
   'Sing a spiritual song.',
   'Read Psalm 100.',
   'Praise God for who He is. Name three things.',
-  'Write down five things you want to give thanks for, and thank God.',
+  'Write down five things you want to give thanks for, and thank God: salvation, the Holy Spirit, the Bible, family, job, health, protection, etc.',
   'Confess your sins.',
   'Read Matthew 7:7-12 aloud.',
   'Write down three personal prayer requests, for yourself and your family, and three requests for the ministry (for the kingdom of God and the church). Ask God for these things.',
