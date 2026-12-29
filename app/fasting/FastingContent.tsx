@@ -42,7 +42,7 @@ export default function FastingContent() {
             </div>
 
             <h2 className="font-serif font-semibold text-2xl md:text-3xl text-church-navy mt-10 mb-6">
-              Suggestion for Each Prayer Time (during the usual meal time)
+              Suggestion for Each Prayer Time (during the usual meal times)
             </h2>
             <ol className="list-decimal space-y-4 pl-6 marker:font-semibold marker:text-church-navy">
               {prayerSteps.map((step) => (
