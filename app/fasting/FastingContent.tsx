@@ -14,7 +14,7 @@ const prayerSteps = [
   'Write down five things you want to give thanks for, and thank God: salvation, the Holy Spirit, the Bible, family, job, health, protection, etc.',
   'Confess your sins.',
   'Read Matthew 7:7-12 aloud.',
-  'Write down three personal prayer requests, for yourself and your family, and three requests for the ministry (for the kingdom of God and the church). Ask God for these things.',
+  'Write down three personal prayer requests, for yourself and your family, and three requests for the ministry (for the kingdom of God and the church). Pray for example for the salvation of souls, fruitfulness, spiritual growth, holiness, wisdom, discernment, labourers in the church, specific missionaries, etc.',
   'Read Mark 11:24.',
   'Thank God that He answers your prayers.',
 ];
