@@ -10,7 +10,7 @@ const introduction = [
 const prayerSteps = [
   'Sing a spiritual song.',
   'Read Psalm 100.',
-  'Praise God for who He is. Name three things.',
+  'Praise God for who He is. Name three things. For example: He is holy, infinitely wise, righteous, merciful, the Creator, the everlasting God, the Most High God, the Judge of all the earth.',
   'Write down five things you want to give thanks for, and thank God: salvation, the Holy Spirit, the Bible, family, job, health, protection, etc.',
   'Confess your sins.',
   'Read Matthew 7:7-12 aloud.',
