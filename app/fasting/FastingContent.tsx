@@ -3,52 +3,52 @@ import AnimatedSection from '@/components/ui/AnimatedSection';
 
 const fastingTypes = [
   {
-    title: 'Vollfasten',
-    text: 'Du verzichtest für die Zeit des Fastens ganz auf feste Nahrung und trinkst nur Wasser oder ungesüßten Tee.',
+    title: 'Full Fast',
+    text: 'You go without all solid food for the duration of the fast and drink only water or unsweetened tea.',
   },
   {
-    title: 'Teilfasten',
-    text: 'Du lässt einzelne Mahlzeiten aus, zum Beispiel das Mittagessen, und nutzt diese Zeit bewusst zum Gebet.',
+    title: 'Partial Fast',
+    text: 'You skip certain meals, such as lunch, and set that time aside for prayer.',
   },
   {
-    title: 'Daniel-Fasten',
-    text: 'Du isst nur einfache Kost wie Gemüse, Obst, Hülsenfrüchte und Wasser und verzichtest auf Fleisch, Süßigkeiten und besondere Genüsse (vgl. Daniel 1,12 und Daniel 10,3).',
+    title: 'Daniel Fast',
+    text: 'You have only simple foods and drink, such as vegetables, fruit, legumes, and water, and avoid meat, sweets, and other treats (see Daniel 1:12 and Daniel 10:3).',
   },
   {
-    title: 'Verzicht auf anderes',
-    text: 'Wer aus gesundheitlichen Gründen nicht auf Nahrung verzichten kann, kann stattdessen auf etwas anderes verzichten, etwa auf Medien, Handy oder Fernsehen, und diese Zeit dem Herrn widmen.',
+    title: 'Other Forms of Fasting',
+    text: 'If you cannot give up food for health reasons, you can give up something else instead, such as media, your phone, or television, and devote that time to the Lord.',
   },
 ];
 
 const prayerFocus = [
-  'Dank für Gottes Güte, Treue und Bewahrung im vergangenen Jahr 2026',
-  'Buße und ein neues Hingeben an den Herrn',
-  'Das neue Jahr 2027: dass wir es ganz in Gottes Hände legen',
-  'Unsere Familien, Ehen, Kinder und Jugendlichen',
-  'Heilung und Trost für Kranke, Schwache und Trauernde',
-  'Unsere Gemeinde, ihre Leitung und alle Dienste',
-  'Die Missionare, die wir unterstützen, und die Menschen, die Jesus noch nicht kennen',
+  'Thanksgiving for God\'s goodness, faithfulness, and protection throughout 2026',
+  'Repentance and renewed dedication to the Lord',
+  'The new year 2027: committing it completely into God\'s hands',
+  'Our families, marriages, children, and young people',
+  'Healing and comfort for the sick, the weary, and those who are grieving',
+  'Our church, its leadership, and all of its ministries',
+  'The missionaries we support and those who do not yet know Jesus',
 ];
 
 const practicalTips = [
-  'Bereite dich innerlich vor: Überlege dir, wofür du beten möchtest, und schreibe deine Gebetsanliegen auf.',
-  'Trinke ausreichend Wasser oder ungesüßten Tee.',
-  'Nutze die Zeit, die du sonst mit Essen verbringst, für Gebet, Bibellesen und Lobpreis.',
-  'Halte dein Fasten im Stillen vor Gott und mache kein Aufsehen darum (Matthäus 6,16-18).',
-  'Plane Ruhepausen ein und vermeide anstrengende körperliche Tätigkeiten.',
+  'Prepare your heart: think about what you want to pray for and write down your prayer requests.',
+  'Drink plenty of water or unsweetened tea.',
+  'Use the time you would normally spend eating for prayer, Bible reading, and praise.',
+  'Keep your fast between you and God, and do not draw attention to it (Matthew 6:16-18).',
+  'Make time to rest and avoid strenuous physical activity.',
 ];
 
-export default function FastenContent() {
+export default function FastingContent() {
   return (
-    <div lang="de">
+    <div lang="en">
       {/* Page header */}
       <section className="bg-church-navy section-padding pt-40">
         <div className="container-base text-center">
           <AnimatedSection>
-            <span className="section-label block mb-4 text-church-gold">Fasten- und Gebetszeit</span>
-            <h1 className="text-white text-5xl md:text-6xl mb-6">Fasten und Gebet</h1>
+            <span className="section-label block mb-4 text-church-gold">Time of Fasting and Prayer</span>
+            <h1 className="text-white text-5xl md:text-6xl mb-6">Fasting and Prayer</h1>
             <p className="font-lora italic text-white/80 text-xl max-w-2xl mx-auto text-balance">
-              Gemeinsam das Jahr mit Gebet und Fasten vor dem Herrn abschließen.
+              Closing the year together in prayer and fasting before the Lord.
             </p>
           </AnimatedSection>
         </div>
@@ -58,10 +58,10 @@ export default function FastenContent() {
       <SectionWrapper bg="cream">
         <div className="max-w-3xl mx-auto">
           <AnimatedSection className="text-center mb-10">
-            <span className="section-label block mb-3">Ablauf</span>
-            <h2 className="text-balance mb-6">Unsere Fasten- und Gebetszeit</h2>
+            <span className="section-label block mb-3">Schedule</span>
+            <h2 className="text-balance mb-6">Our Time of Fasting and Prayer</h2>
             <p className="font-sans text-church-gray text-base md:text-lg leading-relaxed">
-              Wir laden dich herzlich ein, diese Zeit gemeinsam mit uns vor Gott zu verbringen.
+              We warmly invite you to join us during this time of seeking God.
             </p>
           </AnimatedSection>
 
@@ -69,32 +69,32 @@ export default function FastenContent() {
             <div className="bg-church-navy text-white rounded-2xl p-8 md:p-10 space-y-6">
               <div className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-6 border-b border-white/10 pb-6">
                 <span className="font-sans text-xs uppercase tracking-widest text-church-gold w-32 shrink-0 pt-1">
-                  Beginn
+                  Begins
                 </span>
                 <span className="font-sans text-white">
-                  <strong className="font-medium">Mittwoch, 30. Dezember 2026, um 14:00 Uhr</strong>
+                  <strong className="font-medium">Wednesday, 30 December 2026, at 14:00</strong>
                   <br />
-                  <span className="text-white/70">Beginn der Fasten- und Gebetszeit</span>
+                  <span className="text-white/70">Our time of fasting and prayer begins</span>
                 </span>
               </div>
               <div className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-6 border-b border-white/10 pb-6">
                 <span className="font-sans text-xs uppercase tracking-widest text-church-gold w-32 shrink-0 pt-1">
-                  Abschluss
+                  Ends
                 </span>
                 <span className="font-sans text-white">
-                  <strong className="font-medium">Donnerstag, 31. Dezember 2026, um 16:00 Uhr</strong>
+                  <strong className="font-medium">Thursday, 31 December 2026, at 16:00</strong>
                   <br />
-                  <span className="text-white/70">Gebets- und Lobpreistreffen in Stuttgart-Vaihingen</span>
+                  <span className="text-white/70">Prayer and praise meeting in Stuttgart-Vaihingen</span>
                 </span>
               </div>
               <div className="flex flex-col sm:flex-row sm:items-start gap-1 sm:gap-6">
                 <span className="font-sans text-xs uppercase tracking-widest text-church-gold w-32 shrink-0 pt-1">
-                  Ort
+                  Location
                 </span>
                 <span className="font-sans text-white">
                   Victory Baptist Church Stuttgart
                   <br />
-                  Schulze-Delitzsch-Straße 30, 70565 Stuttgart
+                  Schulze-Delitzsch-Straße 30, 70565 Stuttgart-Vaihingen
                 </span>
               </div>
             </div>
@@ -106,31 +106,25 @@ export default function FastenContent() {
       <SectionWrapper bg="white">
         <div className="max-w-3xl mx-auto">
           <AnimatedSection className="text-center mb-10">
-            <span className="section-label block mb-3">Warum wir fasten</span>
-            <h2 className="text-balance mb-6">Gott suchen mit ganzem Herzen</h2>
+            <span className="section-label block mb-3">Why We Fast</span>
+            <h2 className="text-balance mb-6">Seeking God with Our Whole Heart</h2>
             <p className="font-sans text-church-gray text-base md:text-lg leading-relaxed mb-5">
-              Fasten bedeutet, für eine bestimmte Zeit freiwillig auf Nahrung oder auf etwas anderes zu
-              verzichten, um sich ganz auf Gott auszurichten. Es geht nicht darum, Gott zu etwas zu
-              zwingen, sondern darum, ihm näher zu kommen, unser Herz zu demütigen und ihm unsere
-              Anliegen im Gebet hinzulegen.
+              Fasting means voluntarily going without food or something else for a set period of time in order
+              to focus fully on God. It is not about forcing God to do anything. It is about drawing closer
+              to Him, humbling our hearts, and bringing our concerns to Him in prayer.
             </p>
             <p className="font-sans text-church-gray text-base md:text-lg leading-relaxed">
-              Am Ende eines Jahres ist das eine gute Gelegenheit, Gott für seine Güte zu danken, Buße zu
-              tun und das neue Jahr bewusst mit ihm zu beginnen.
+              At the end of the year, this is a good opportunity to thank God for His goodness, to repent,
+              and to intentionally begin the new year with Him.
             </p>
           </AnimatedSection>
 
           <AnimatedSection delay={0.1}>
             <blockquote className="bible-quote text-lg md:text-xl leading-relaxed mb-3 text-center">
-              Wenn ihr fastet, sollt ihr nicht sauer sehen wie die Heuchler; denn sie verstellen ihr
-              Angesicht, auf daß sie vor den Leuten scheinen mit ihrem Fasten. Wahrlich ich sage euch:
-              Sie haben ihren Lohn dahin. Wenn du aber fastest, so salbe dein Haupt und wasche dein
-              Angesicht, auf daß du nicht scheinest vor den Leuten mit deinem Fasten, sondern vor
-              deinem Vater, welcher verborgen ist; und dein Vater, der in das Verborgene sieht, wird
-              dir&apos;s vergelten öffentlich.
+              Moreover when ye fast, be not, as the hypocrites, of a sad countenance: for they disfigure their faces, that they may appear unto men to fast. Verily I say unto you, They have their reward. But thou, when thou fastest, anoint thine head, and wash thy face; That thou appear not unto men to fast, but unto thy Father which is in secret: and thy Father, which seeth in secret, shall reward thee openly.
             </blockquote>
             <p className="font-sans text-sm uppercase tracking-widest text-church-gold text-center">
-              Matthäus 6,16-18 (Luther 1545)
+              Matthew 6:16-18 (KJV)
             </p>
           </AnimatedSection>
         </div>
@@ -140,11 +134,11 @@ export default function FastenContent() {
       <SectionWrapper bg="cream">
         <div className="max-w-4xl mx-auto">
           <AnimatedSection className="text-center mb-10">
-            <span className="section-label block mb-3">Wie kann ich fasten?</span>
-            <h2 className="text-balance mb-6">Verschiedene Arten des Fastens</h2>
+            <span className="section-label block mb-3">Ways to Participate</span>
+            <h2 className="text-balance mb-6">Different Kinds of Fasting</h2>
             <p className="font-sans text-church-gray text-base md:text-lg leading-relaxed">
-              Jeder darf vor Gott entscheiden, wie er fastet. Wichtig ist nicht die Art des Fastens,
-              sondern ein Herz, das Gott sucht.
+              Each person is free to decide before God how to fast. What matters most is not the kind of fast,
+              but a heart that seeks God.
             </p>
           </AnimatedSection>
           <div className="grid gap-6 md:grid-cols-2">
@@ -164,8 +158,8 @@ export default function FastenContent() {
       <SectionWrapper bg="white">
         <div className="max-w-3xl mx-auto">
           <AnimatedSection className="text-center mb-10">
-            <span className="section-label block mb-3">Praktische Hinweise</span>
-            <h2 className="text-balance mb-6">So kannst du dich vorbereiten</h2>
+            <span className="section-label block mb-3">Practical Tips</span>
+            <h2 className="text-balance mb-6">How to Prepare</h2>
           </AnimatedSection>
           <AnimatedSection delay={0.1}>
             <ul className="space-y-4 mb-10">
@@ -179,13 +173,12 @@ export default function FastenContent() {
           </AnimatedSection>
           <AnimatedSection delay={0.2}>
             <div className="rounded-2xl border-l-4 border-church-gold bg-church-cream p-6 md:p-8">
-              <h3 className="font-serif font-semibold text-xl text-church-navy mb-3">Hinweis zur Gesundheit</h3>
+              <h3 className="font-serif font-semibold text-xl text-church-navy mb-3">A Note About Your Health</h3>
               <p className="font-sans text-church-gray leading-relaxed">
-                Wer eine Erkrankung hat, regelmäßig Medikamente einnimmt, schwanger ist oder stillt, oder
-                wer älter ist, sollte vor dem Fasten ärztlichen Rat einholen. Kinder und Jugendliche
-                sollten nicht ohne Rücksprache mit ihren Eltern fasten. Niemand muss aus Pflichtgefühl
-                fasten: Wer nicht auf Nahrung verzichten kann, kann trotzdem mitbeten oder auf etwas
-                anderes verzichten.
+                If you have a medical condition, take medication regularly, are pregnant or breastfeeding, or
+                are elderly, please consult a doctor before fasting. Children and teenagers should not fast
+                without consulting their parents. No one should feel obligated to fast: if you cannot go
+                without food, you can still join us in prayer or give up something else.
               </p>
             </div>
           </AnimatedSection>
@@ -196,10 +189,10 @@ export default function FastenContent() {
       <SectionWrapper bg="cream">
         <div className="max-w-3xl mx-auto">
           <AnimatedSection className="text-center mb-10">
-            <span className="section-label block mb-3">Gebetsanliegen</span>
-            <h2 className="text-balance mb-6">Wofür wir beten können</h2>
+            <span className="section-label block mb-3">Prayer Requests</span>
+            <h2 className="text-balance mb-6">What We Can Pray For</h2>
             <p className="font-sans text-church-gray text-base md:text-lg leading-relaxed">
-              Diese Vorschläge können dir helfen, deine Gebetszeit zu gestalten:
+              These suggestions may help you use your time in prayer:
             </p>
           </AnimatedSection>
           <AnimatedSection delay={0.1}>
@@ -221,19 +214,18 @@ export default function FastenContent() {
       <SectionWrapper bg="white">
         <div className="max-w-3xl mx-auto">
           <AnimatedSection className="text-center mb-10">
-            <span className="section-label block mb-3">Das Fasten beenden</span>
-            <h2 className="text-balance mb-6">Gemeinsamer Abschluss</h2>
+            <span className="section-label block mb-3">Ending the Fast</span>
+            <h2 className="text-balance mb-6">Closing Together</h2>
             <p className="font-sans text-church-gray text-base md:text-lg leading-relaxed mb-5">
-              Wir beenden unsere Fasten- und Gebetszeit am{' '}
-              <strong className="text-church-navy">Donnerstag, 31. Dezember 2026, um 16:00 Uhr</strong> mit
-              einem Gebets- und Lobpreistreffen in Stuttgart-Vaihingen (Schulze-Delitzsch-Straße 30,
-              70565 Stuttgart). Dort danken wir Gott gemeinsam, loben ihn und legen das neue Jahr in
-              seine Hände.
+              We will end our time of fasting and prayer on{' '}
+              <strong className="text-church-navy">Thursday, 31 December 2026, at 16:00</strong> with
+              a prayer and praise meeting at Victory Baptist Church Stuttgart (Schulze-Delitzsch-Straße 30,
+              70565 Stuttgart-Vaihingen). There we will thank God together, praise Him, and commit the new
+              year into His hands.
             </p>
             <p className="font-sans text-church-gray text-base md:text-lg leading-relaxed">
-              Beende dein Fasten behutsam: Beginne mit einer leichten Mahlzeit und iss zunächst kleine
-              Portionen, damit sich dein Körper wieder an die Nahrung gewöhnen kann. Brich dein Fasten
-              mit Freude und Dankbarkeit.
+              End your fast gently: start with a light meal and eat small portions at first, so your body can
+              get used to food again. Break your fast with joy and thanksgiving.
             </p>
           </AnimatedSection>
         </div>

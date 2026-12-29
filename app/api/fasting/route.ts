@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { FASTEN_COOKIE, fastenToken, isCorrectPassword } from '@/lib/fastenAuth';
+import { FASTEN_COOKIE, fastenToken, isCorrectPassword } from '@/lib/fastingAuth';
 
 export const dynamic = 'force-dynamic';
 

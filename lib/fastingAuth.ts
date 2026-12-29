@@ -1,6 +1,6 @@
 import { createHash, timingSafeEqual } from 'crypto';
 
-// Server-side password gate for the Fasten page.
+// Server-side password gate for the Fasting page.
 // The page content is only rendered on the server after the unlock cookie is present,
 // so it never appears in the HTML sent to a locked visitor.
 

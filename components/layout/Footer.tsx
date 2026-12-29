@@ -8,7 +8,7 @@ const quickLinks = [
   { label: 'Our Beliefs',   href: '/about' },
   { label: 'Way to Heaven', href: '/way-to-heaven' },
   { label: 'Offering',      href: '/giving' },
-  { label: 'Fasten',        href: '/fasten' },
+  { label: 'Fasting',       href: '/fasting' },
   { label: 'Contact',       href: '/contact' },
 ];
 
